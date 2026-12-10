@@ -33,7 +33,7 @@ const VIDEOS = [
     course: "آزمایشگاه",
     instructor: "امیر محمد مرادی ",
     session: "جلسه ۱",
-    description: "دانشجوی کارشناسی مهندسی برق 1403 ",
+    description: "دانشجوی کاردانی مهندسی برق 1403 ",
     embedUrl: ""
   },
 {
@@ -42,7 +42,7 @@ const VIDEOS = [
     course: "آزمایشگاه",
     instructor: "امیر محمد مرادی ",
     session: "جلسه 2",
-    description: "دانشجوی کارشناسی مهندسی برق 1403 ",
+    description: "دانشجوی کاردانی مهندسی برق 1403 ",
     embedUrl: ""
   },
 {
@@ -51,7 +51,7 @@ const VIDEOS = [
     course: "آزمایشگاه",
     instructor: "امیر محمد مرادی ",
     session: "جلسه 3",
-    description: "دانشجوی کارشناسی مهندسی برق 1403 ",
+    description: "دانشجوی کاردانی مهندسی برق 1403 ",
     embedUrl: ""
   },
 
