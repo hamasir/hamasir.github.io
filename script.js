@@ -16,7 +16,7 @@ const VIDEOS = [
     instructor: "علیرضا زمندی",
     session: "جلسه 1",
     description: "دانشجوی کارشناسی مهندسی برق 1402", 
-    embedUrl: "https://www.aparat.com/v/ehwy937"
+   embedUrl: "https://www.aparat.com/video/video/embed/videohash/ehwy937/vt/frame",
   },
   {
     id: 2,
@@ -25,7 +25,7 @@ const VIDEOS = [
     instructor: "نرگس فرهمند فر",
     session: "جلسه 1",
     description: "دانشجوی کارشناسی مهندسی برق 1402",
-    embedUrl: "https://www.aparat.com/v/ohw6sj6"
+    embedUrl: ""
   },
   {
     id: 3,
@@ -34,7 +34,7 @@ const VIDEOS = [
     instructor: "امیر محمد مرادی ",
     session: "جلسه ۱",
     description: "دانشجوی کاردانی مهندسی برق 1403 ",
-    embedUrl: "https://www.aparat.com/v/hmc1c1k"
+    embedUrl: ""
   },
 {
     id: 4,
