@@ -61,7 +61,7 @@ const VIDEOS = [
     instructor: "سارا ابراهیم زاده",
     session: "جلسه 1",
     description: "دانشجوی کارشناسی مهندسی برق 1402",
-    embedUrl: "https://www.aparat.com/video/video/embed/videohash/vnq2hjb/vt/frame",
+    embedUrl: "https://www.aparat.com/video/video/embed/videohash/ezdq368/vt/frame",
   },
   
 ];
