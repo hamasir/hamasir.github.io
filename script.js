@@ -25,7 +25,7 @@ const VIDEOS = [
     instructor: "نرگس فرهمند فر",
     session: "جلسه 1",
     description: "دانشجوی کارشناسی مهندسی برق 1402",
-    embedUrl: ""
+    embedUrl: "https://www.aparat.com/video/video/embed/videohash/ohw6sj6/vt/frame",
   },
   {
     id: 3,
@@ -34,7 +34,7 @@ const VIDEOS = [
     instructor: "امیر محمد مرادی ",
     session: "جلسه ۱",
     description: "دانشجوی کاردانی مهندسی برق 1403 ",
-    embedUrl: ""
+    embedUrl: "https://www.aparat.com/video/video/embed/videohash/hmc1c1k/vt/frame",
   },
 {
     id: 4,
@@ -43,7 +43,7 @@ const VIDEOS = [
     instructor: "امیر محمد مرادی ",
     session: "جلسه 2",
     description: "دانشجوی کاردانی مهندسی برق 1403 ",
-    embedUrl: ""
+    embedUrl: "https://www.aparat.com/video/video/embed/videohash/eiczo79/vt/frame",
   },
 {
     id: 5,
@@ -52,7 +52,7 @@ const VIDEOS = [
     instructor: "امیر محمد مرادی ",
     session: "جلسه 3",
     description: "دانشجوی کاردانی مهندسی برق 1403 ",
-    embedUrl: ""
+    embedUrl: "https://www.aparat.com/video/video/embed/videohash/vnq2hjb/vt/frame",
   },
  {
     id: 6,
@@ -61,7 +61,7 @@ const VIDEOS = [
     instructor: "سارا ابراهیم زاده",
     session: "جلسه 1",
     description: "دانشجوی کارشناسی مهندسی برق 1402",
-    embedUrl: ""
+    embedUrl: "https://www.aparat.com/video/video/embed/videohash/vnq2hjb/vt/frame",
   },
   
 ];
